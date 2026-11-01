@@ -214,8 +214,7 @@
     <td>
      Cet article explique ce qui se cache derrière le concept des collections sous NuTyX.
      L'utilisateur NuTyX ne doit pas trop se soucier des collections pour une utilisation normale.
-     Par contre, il est primordiale pour un contributeur NuTyX d'assimiler ce concept original sous NuTyX.
-     Les collections sont classés en 5 ensembles distincts. Chaque ensemble a une responsabilité bien précise.
+     Par contre, il est bon d'en comprendre le principe pour un contributeur NuTyX.
     </td>
    </tr>
 

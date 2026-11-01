@@ -4,18 +4,7 @@
   <p>
    Under NuTyX, a set of packages is held in a collection.
   <p>
-   They are 5 officials collections on NuTyX.
-  <p>
-   A collection includes 3 fundamental properties:
-   <ul>
-     <li>
-      Independent
-     <li>
-      Hierarchy
-     <li>
-      Interdepencies between them
-   </ul>
-   Even if these properties could look contradictory, we will see in this tutorial why they are justified.
+   They are 2 officials collections on NuTyX.
      
  <h2>Definition</h2>
    Under NuTyX, a collection is a set of recepts and binaries packages.
@@ -23,106 +12,51 @@
    These functionalities are organised as follows:
    <ul>
     <li>
-     Librairies and utilities for a base system
-    <li>
      Librairies and utilities for a command line interface (cli)
     <li>
      Librairies and utilities for a graphical user interface (gui)
    </ul>
-    At the moment, some  of the most common graphical interfaces are available in gui collection:
-   <ul>
-     <li>
-      GNOME
-     <li>
-      XFCE4
-     <li>
-      KDE6
-    </ul>
-  <h2>Collections management via cards</h2>
+
+ <h2>Collections management via cards</h2>
    Because of their concept, each collection contains it's own meta-data files.
    When adding / removing a package from a collection, only the meta-data files of this collection will need to be modified.
    This property offers maximum flexibility to the users and to the Package manager.
+
   <h2>Collections hierachy</h2>
-   The hierachy of collections is an important concept. 
-    <p>
-    Here the symbol "->" should be interpreted as "depends on"
-    <p>
-     Here is the fundamental rule:
-    <p>
-     cli-extra -> cli -> base
-    <p>
-     gui-extra -> gui -> cli -> base
-    <p>
-     With this well established rule, the following concept is defined:
-     <ul>
-      <li>
-       A package from the <i>base</i> collection can only use dependencies from the same <i><u>base</u></i> collection.
-      <li>
-       A package from the <i>cli</i> collection can only use dependencies from <i><u>base</u></i> or <i><u>cli</u></i> collections.
-      <li>
-       A package from the <i>gui</i> collection can only use dependencies from <i><u>base</u></i>, <i><u>cli</u></i> or <i><u>gui</u></i> collections.
-      <li>
-       A package from the <i>cli-extra</i> collection, including all the kernels and firmwares can only use dependencies from <i><u>base</u></i>, <i><u>cli</u></i> or <i><u>gui</u></i> collections.
-      <li>
-       A package from the <i>gui-extra</i> collection, including all packages not compiled on NuTyX, can only use dependencies from <i><u>base</u></i>, <i><u>cli</u></i> or <i><u>gui</u></i> collections.
-     </ul>
-
-  <h2>Interdependencies</h2>
-    The NuTyX collections are interdependent in the following ways: 
-    <ul>
-     <li>
-      <b>base</b>:
-       The <i>base</i> collection is the set of a minimum base system, it will always be needed.
-      <p>
-       All the others collections depend on the <i>base</i> collection.
-    <li>
-     <b>cli</b>:
-       The <i>cli</i> collection contains all the libraries and applications used by a command line interface.
-     <p>
-       Only the <i>base</i> collection is a dependencie of the <i>cli</i> collection.
-    <li>
-     <b>gui</b>:
-      The <i>gui</i> collection contains all the libraries and applications used by a graphical interface.
-     <p>
-      The <i>base</i> and <i>cli</i> collections are dependencies of the <i>gui</i> collection.
-    <li>
-     <b>cli-extra</b>:
-      The <i>cli-extra</i> collection contains all the kernels and firmwares.
-     <p>
-      The <i>base</i>, <i>cli</i> and <i>gui</i> collections are the dependencies of the <i>gui</i> collection.
-
-    <li>
-     <b>gui-extra</b>:
-      The <i>gui-extra</i> collection contains all application not compiled on NuTyX.
-     <p>
-      The <i>base</i>, <i>cli</i> and <i>gui</i> are the dependencies of the <i>gui-extra</i> collection.
-   </ul>
- <h2>The groups of collection</h2>
-  <h3>A. The base system collection</h3>
+   The hierachy of collections is very simple. 
    <p>
-    The collection consisting of the base system is:
-   <ul>
-    <li>
-      base
-   </ul>
-  <h3>B. The core system collections</h3>
+     <i>gui</i> depends on <i>cli</i>.
+   <p>
+     All other collections will depend on <i>gui</i> which depend on <i>cli</i>.
+
+ <h2>The groups of collection</h2>
+  <h3>A. The core system collections</h3>
    <p>
     The collections consisting of the core system are:
- <ul>
-   <li>
-    cli
-   <li>
-    gui
- </ul>
-  <h3>C. The Extra collections</h3>
+    <ul>
+     <li>
+      cli
+     <li>
+      gui
+    </ul>
+
+  <h3>B. The others collections</h3>
    <p>
-    The 'extra' collections are:
- <ul>
-   <li>
-    cli-extra
-   <li>
-    gui-extra
+    The others collections are:
+   <ul>
+    <li>
+     kernels
+    <li>
+     ncbu
+    <li>
+     kde
+    <li>
+     cosmic
+    <li>
+     gnome
+    <li>
+    xfce
  </ul>
    
-  <h2>And now ?</h2>
+ <h2>And now ?</h2>
    Collections have no more secrets for you. Now is time to try to <a href="build-package">create your first package</a>.

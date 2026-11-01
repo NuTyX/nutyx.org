@@ -4,108 +4,32 @@
   <p>
    Sous NuTyX, un jeu de paquets est regroupé dans une collection.
   <p>
-   Il y a 5 collections officielles sur NuTyX.
-  <p> 
-   Chaque collection possède 3 propriétés fondamentales:
-   <ul>
-     <li>
-      Indépendante
-     <li>
-      Hiérachisée
-     <li>
-      Interdépendance entre elles
-   </ul>
-   Même si ces trois propriétés peuvent paraître contradictoires, on verra dans cet article pourquoi elles sont justifiées.
+   Il y a 2 collections officielles sur NuTyX.
      
  <h2>Définition</h2>
    Sous NuTyX, une collection regroupe un ensemble de recettes et de paquets binaires.
-   Cet ensemble fournit certaines fonctionnalitées.
-   Ces fonctionnalités sont classées de la façon suivante:
+   Ces fonctionnalités sont classées en deux collections:
    <ul>
-    <li>
-     Librairies et utilitaires pour un système de base
     <li>
      Librairies et utilitaires pour une interface en ligne de commande (cli)
     <li>
      Librairies et utilitaires pour une interface graphique (gui)
    </ul>
-    Actuellement, les interfaces graphique les plus courantes se trouvent dans la collection gui:
-   <ul>
-     <li>
-      GNOME
-     <li>
-      XFCE4
-     <li>
-      KDE6
-   </ul>
+
   <h2>La gestion des collections par cards</h2>
    De par leur conception, chaque collection possède son propre fichier contenant les meta-données.
    Lors d'ajout / retrait d'un paquet d'une collection, seul les meta-données de la dite collection seront modifiées.
    Cette propriété offre donc une flexibilitée maximale aux utilisateurs et gestionnaires des paquets.
+
   <h2>La hiérachie des collections</h2>
-    La hiérarchie des différentes collections est un concept très important.
+    La hiérarchie des différentes collections est très simple.
     <p>
-     Ici le symbole "->" s'interprète "dépend de"
+     <i>gui</i> dépend de <i>cli</i>
     <p>
-     Elle se fait de la façon suivante:
-    <p>
-     cli-extra -> gui -> cli -> base
-    <p>
-     gui-extra -> gui -> cli -> base
-    <p>
-     Grâce à cette hiérachie bien établie, le concept suivant est défini:
-     <ul>
-      <li>
-       Un paquet de la collection <i>base</i> peut utiliser uniquement des dépendances en provenance de la collection <i><u>base</u></i>.
-      <li>
-       Un paquet de la collection <i>cli</i> peut utiliser des dépendances en provenance des collections <i><u>base</u></i> ou <i><u>cli</u></i>.
-      <li>
-       Un paquet de la collection <i>gui</i> peut utiliser des dépendances en provenance des collections <i><u>base, cli</u></i> ou <i><u>gui</u></i>.
-      <li>
-       Un paquet de la collection <i>cli-extra</i> peut utiliser des dépendances en provenance des collections <i><u>base, cli</u></i> ou <i><u>gui</u></i>.
-      <li>
-       Un paquet de la collection <i>gui-extra</i> peut utiliser des dépendances en provenance des collections <i><u>base, cli</u></i> ou <i><u>gui</u></i>.
-     </ul>
+     Toute autre collection va dépendre de <i>gui</i> qui dépend donc de <i>cli</i>
 
-  <h2>Leur interdépendances</h2>
-    Les collections de NuTyX sont interdépendantes de la façon suivante:
-    <ul>
-     <li>
-      <b>base</b>:
-    La collection <i>base</i> étant la collection contenant le système de base minimum, elle sera toujours necessaire.
-    <p>
-    Toutes les autres collections dépendent donc de la collection <i>base</i>. 
-    <li>
-     <b>cli</b>:
-    La collection <i>cli</i> contient toutes les librairies et applications pouvant être utilisées par une interface en ligne de commande.
-    <p>
-    Seule la collection <i>base</i> est une dépendance de la collection <i>cli</i>.
-    <li>
-     <b>gui</b>:
-    La collection <i>gui</i> contient toutes les librairies et applications pouvant être utilisées par une interface graphique.
-    <p>
-    Les collections <i>base</i> et <i>cli</i> sont les dépendances de la collection <i>gui</i>.    
-    <li>
-     <b>cli-extra</b>:
-    La collection <i>cli-extra</i> contient les différents kernels et firmwares.
-    <p>
-     Les collections <i>base</i>, <i>cli</i> et <i>gui</i> sont les dépendances de la collection <i>cli-extra</i>.
-    <li>
-     <b>gui-extra</b>:
-    La collection <i>gui-extra</i> contient des applications qui ne sont pas compilée sous NuTyX.
-    <p>
-     Les collections <i>base</i>, <i>cli</i> et <i>gui</i> sont les dépendances de la collection <i>gui-extra</i>
-
-   </ul>
  <h2>Les differents groupes de collection</h2>
-  <h3>A. La collection du système de base</h3>
-   <p>
-    La collection constituant la base du système est:
-   <ul>
-    <li>
-      base
-   </ul>
-  <h3>B. Les collections du coeur du système</h3>
+  <h3>A. Les collections du coeur du système</h3>
    <p>
     Les collections constituant le coeur du système sont:
  <ul>
@@ -114,14 +38,22 @@
    <li>
     gui
  </ul>
-  <h3>C. Les collections extra</h3>
+  <h3>B. Les autres collections</h3>
    <p>
-    Les collections extra sont:
+    Les autres collections sont:
  <ul>
    <li>
-    cli-extra
+    kernels
    <li>
-    gui-extra
+    ncbu
+   <li>
+    kde
+   <li>
+    cosmic
+   <li>
+    gnome
+   <li>
+    xfce
  </ul>
    
   <h2>Et maintenant ?</h2>
