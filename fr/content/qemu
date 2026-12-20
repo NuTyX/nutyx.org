@@ -1,13 +1,11 @@
 <h1>Installer QEMU et démarrer une machine virtuelle</h1>
 
  <h2>Introduction</h2>
-  Pour créer une machine virtuelle qemu à l'aide de scripts uniques NuTyX et démarrer la machine virtuelle
+  Pour créer une machine virtuelle qemu à l'aide d'un petit script NuTyX et démarrer la machine virtuelle
 
  <h2>Installer Qemu</h2>
   Le paquet est nommé qemu.
   <pre class="command_user"><kbd>sudo cards install qemu</kbd></pre>
- <p>
-  Cela installera tous les fichiers nécessaires et 2 scripts "<b>configvm</b> et <b>startvm</b>" qui nous aideront à créer et démarrer une vm.
 
  <h2>Configurer Qemu</h2>
   <pre class="output">
@@ -40,14 +38,14 @@ to be able to use qemu:
   <ul>
    <li>
     Démarrer le script de configuration
-    <pre class="command_user"><kbd>configvm</kbd></pre>
+    <pre class="command_user"><kbd>setup-vm NuTyX-xfce4</kbd></pre>
    <li>
     Cela lancera le script demandant un certain nombre d'options.
     <p>
     <ul>
      <li>
-      Le nom de la machine virtuelle. Entrez un nom par exemple :
-      <pre class="output">NuTyX-base</pre>
+      Le nom de la machine virtuelle sera:
+      <pre class="output">NuTyX-xfce4</pre>
      <li>
       La taille de la VM par défaut est <b>30G</b>
       Vous pouvez changer en entrant la taille requise.
@@ -104,10 +102,10 @@ to be able to use qemu:
    <ul>
     <li>
      Pour démarrer une machine virtuelle prédéfinie.
-     <pre class="command_user"><kbd>startvm</kbd></pre>
+     <pre class="command_user"><kbd>setup-vm</kbd></pre>
    </ul>
   <p>
-   Cela donnera 2 avertissements "Vous n'avez pas indiqué QUELLE VM démarrer, mais il listera toutes les VM disponibles.
-   Sélectionnez celle que vous voulez. Entrez simplement le nom de quelle VM.
+   Cela donnera 1 avertissements "Attention ... Le seul argument manque, quel VM souhaitez-vous démarrer ?"
+   Sélectionnez celle que vous voulez. Entrez simplement le nom de la VM.
   <p>
    Profitez de votre installation de qemu.

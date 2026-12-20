@@ -1,13 +1,11 @@
 <h1>Install QEMU and start a virtual machine</h1>
 
  <h2>Introduction</h2>
-  To Create a qemu virtual machine using NuTyX unique scripts and start the vm
+  To Create a qemu virtual machine using a tiny NuTyX script and start the vm
 
  <h2>Install Qemu</h2>
   The package is named qemu. 
   <pre class="command_user"><kbd>sudo cards install qemu</kbd></pre>
- <p>
-  This will install all needed files and 2 scripts "<b>configvm</b> and <b>startvm</b>" that will helpe us to create and start a vm.
 
  <h2>Configure Qemu</h2>
   <pre class="output">
@@ -40,14 +38,14 @@ to be able to use qemu:
   <ul>
    <li>
     Start the config script
-    <pre class="command_user"><kbd>configvm</kbd></pre>
+    <pre class="command_user"><kbd>setup-vm NuTyX-xfce4</kbd></pre>
    <li>
     This will start the script asking a number of options.
     <p>
     <ul>
      <li>
-      The name of the VM. Enter a name for example:
-      <pre class="output">NuTyX-base</pre>
+      The name of the VM will be:
+      <pre class="output">NuTyX-xfce4</pre>
      <li>
       The size of VM Default is <b>30G</b>
       You can change by entering the size required.
@@ -107,7 +105,7 @@ to be able to use qemu:
      <pre class="command_user"><kbd>startvm</kbd></pre>
    </ul>
   <p>
-   This will give 2 Warnings " You didn't state WHICH VM to start, but it will list all availble VM's.
+   This will give 1 Warnings "Warning .... The only argument is missing, what is the VM you want to start ?"
    Select the 1 you want. Simply enter the Name of which VM.
   <p>
    Enjoy your qemu installation.
