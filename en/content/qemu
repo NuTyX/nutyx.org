@@ -32,20 +32,20 @@ to be able to use qemu:
       Make sure the Downloaded iso is in ~/VM-qemu/iso dir.
    </ul>
   <p>
-   for example, the <b>64bits</b> <b>26.09.0</b> version <b>XFCE4</b> iso will be:
+   for example, the <b>64bits</b> <b>26.09.0</b> version <b>KDE6</b> iso will be:
   <p>
-   <a class="url" href="https://sourceforge.net/projects/nutyx/files/ISOs/NuTyX_x86_64-26.09.0-XFCE4.iso">https://sourceforge.net/projects/nutyx/files/ISOs/NuTyX_x86_64-26.09.0-XFCE4.iso</a>
+   <a class="url" href="https://sourceforge.net/projects/nutyx/files/ISOs/NuTyX_x86_64-26.09.0-KDE6.iso">https://sourceforge.net/projects/nutyx/files/ISOs/NuTyX_x86_64-26.09.0-KDE6.iso</a>
   <ul>
    <li>
     Start the config script
-    <pre class="command_user"><kbd>setup-vm NuTyX-xfce4</kbd></pre>
+    <pre class="command_user"><kbd>setup-vm NuTyX-kde</kbd></pre>
    <li>
     This will start the script asking a number of options.
     <p>
     <ul>
      <li>
       The name of the VM will be:
-      <pre class="output">NuTyX-xfce4</pre>
+      <pre class="output">NuTyX-kde</pre>
      <li>
       The size of VM Default is <b>30G</b>
       You can change by entering the size required.
@@ -102,7 +102,7 @@ to be able to use qemu:
    <ul>
     <li>
      To start a prebuilt VM.
-     <pre class="command_user"><kbd>startvm</kbd></pre>
+     <pre class="command_user"><kbd>setup-vm</kbd></pre>
    </ul>
   <p>
    This will give 1 Warnings "Warning .... The only argument is missing, what is the VM you want to start ?"

@@ -32,20 +32,20 @@ to be able to use qemu:
       Assurez-vous que l'iso téléchargé se trouve dans le répertoire ~/VM-qemu/iso.
    </ul>
   <p>
-   par exemple, l'iso <b>64bits</b> version <b>26.09.0</b> de <b>XFCE4</b>  sera :
+   par exemple, l'iso <b>64bits</b> version <b>26.09.0</b> de <b>KDE6</b>  sera :
   <p>
-   <a class="url" href="https://sourceforge.net/projects/nutyx/files/ISOs/NuTyX_x86_64-26.09.0-XFCE4.iso">https://sourceforge.net/projects/nutyx/files/ISOs/NuTyX_x86_64-26.09.0-XFCE4.iso</a>
+   <a class="url" href="https://sourceforge.net/projects/nutyx/files/ISOs/NuTyX_x86_64-26.09.0-KDE6.iso">https://sourceforge.net/projects/nutyx/files/ISOs/NuTyX_x86_64-26.09.0-KDE6.iso</a>
   <ul>
    <li>
     Démarrer le script de configuration
-    <pre class="command_user"><kbd>setup-vm NuTyX-xfce4</kbd></pre>
+    <pre class="command_user"><kbd>setup-vm NuTyX-kde</kbd></pre>
    <li>
     Cela lancera le script demandant un certain nombre d'options.
     <p>
     <ul>
      <li>
       Le nom de la machine virtuelle sera:
-      <pre class="output">NuTyX-xfce4</pre>
+      <pre class="output">NuTyX-kde</pre>
      <li>
       La taille de la VM par défaut est <b>30G</b>
       Vous pouvez changer en entrant la taille requise.
