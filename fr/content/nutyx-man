@@ -450,22 +450,20 @@ UPGRADE         ^etc/X11/XF86Config$    NO</pre>
   <p>
    La commande <b>cards search service</b> affichera la liste des paquets de service disponible.
   <p>
-   Une fois installé, ils sont disponibles (cups, gdm, sshd, ...) dans le dossier <b>/etc/rc.d/init.d</b>
-  <p>
    Mise en route du serviceX
-   <pre class="command"><kbd>/etc/rc.d/init.d/serviceX start</kbd></pre>
+   <pre class="command"><kbd>sudo systemctl start nomduservice.service</kbd></pre>
   <p>
    Arrêt du serviceX
-   <pre class="command"><kbd>/etc/rc.d/init.d/serviceX stop</kbd></pre>
+   <pre class="command"><kbd>sudo systemctl stop nomduservice.service</kbd></pre>
   <p>
-   Redémarrage du serviceX cette option n'est pas toujours disponible.
-   <pre class="command"><kbd>/etc/rc.d/init.d/serviceX restart</kbd></pre>
+   Redémarrage du serviceX
+   <pre class="command"><kbd>sudo systemctl restart nomduservice.service</kbd></pre>
 
  <h2>EN CAS DE PROBLEMES</h2>
    <p>
     Il existe de nombreux fichiers logs qui peuvent afficher de précieuses informations.
    <p>
-    Les informations de démarrage se trouvent dans les fichiers <b>/var/log/boot.log</b> et <b>/var/log/sys.log</b>.
+    Les informations de démarrage se trouvent via la commande: <b>sudo dmesg</b>.
    <p>
     Les informations du dernier lancement du serveur X se trouvent dans le fichier <b>/var/log/Xorg.0.log</b>.
    <p>
@@ -477,9 +475,9 @@ UPGRADE         ^etc/X11/XF86Config$    NO</pre>
 
  <h2>AIDE EN LIGNE</h2>
   <p>
-   <b>IRC</b> rejoindre le canal <b>#nutyx</b> sur le réseau irc.freenode.net (utf-8).
+   <b>IRC</b> rejoindre le canal <b>https://t.me/groupnutyx</b> sur le réseau Telegram.
   <p>
-   <b>Site des utilisateurs</b> http://www.nutyx.org
+   <b>Site des utilisateurs</b> https://www.nutyx.org/fr/
 
  <h2>FICHIERS</h2>
       <pre class="output"><b>/etc/cards.conf,
@@ -492,7 +490,6 @@ UPGRADE         ^etc/X11/XF86Config$    NO</pre>
 /etc/fstab,
 /etc/profile.d/i18n.sh,
 /var/log/install.log,
-/var/lib/pkg/nutyx-version,
 /var/lib/pkg/pkgadd.conf</b></pre>
 
  <h2>AUTEURS</h2>
@@ -507,7 +504,7 @@ useradd(8), userdel(8)</pre>
 
  <h2>COPYRIGHT</h2>
     <pre class="output">
-Copyright (C) 2011 - 2021 Thierry Nuttens - Pierre Bouchet
+Copyright (C) 2011 - 2026 Thierry Nuttens - Pierre Bouchet
 
 Ceci est un document libre publié sous licence libre WTFPL - Do What The Fuck You Want To Public License.
 ( http://www.wtfpl.net/ ) </pre>

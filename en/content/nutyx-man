@@ -430,22 +430,20 @@ UPGRADE         ^etc/X11/XF86Config$    NO</pre>
   <p>
    The command <b>cards search service</b> will printout the list of all available service packages.
   <p>
-   Once installed, their start-up scripts (cups, gdm, sshd, etc...) can be found in the <b>/etc/rc.d/init.d</b> directory
-  <p>
    Example: Starting the X service
-   <pre class="command"><kbd>/etc/rc.d/init.d/Xservice start</kbd></pre>
+   <pre class="command"><kbd>sudo systemctl start nameoftheservice.service</kbd></pre>
   <p>
    Stopping the X service
-   <pre class="command"><kbd>/etc/rc.d/init.d/Xservice stop</kbd></pre>
+   <pre class="command"><kbd>sudo systemctl stop nameoftheservice.service</kbd></pre>
   <p>
-   Restarting the service (this option is not available for all services).
-   <pre class="command"><kbd>/etc/rc.d/init.d/Xservice restart</kbd></pre>
+   Restarting the service
+   <pre class="command"><kbd>sudo systemctl restart nameoftheservice.service</kbd></pre>
 
  <h2>IN CASE OF PROBLEMS</h2>
      <p>
       If you run into a problem, Linux automatically produces a variety of log files which can provide useful information.
      <p>
-      There is a record of the boot process in <b>/var/log/boot.log</b> and more complete system messages in <b>/var/log/sys.log</b>.
+      There is a record of the boot process via the command: <b>sudo dmesg</b>.
      <p>
       A record of the last start-up of the X server is in the file <b>/var/log/Xorg.0.log</b>.
      <p>
@@ -455,9 +453,9 @@ UPGRADE         ^etc/X11/XF86Config$    NO</pre>
 
  <h2>ONLINE HELP</h2>
     <p>
-     <b>IRC:</b> join the chat room <b>#nutyx</b> on the irc.freenode.net (utf-8) network
+     <b>Telegram:</b> join the chat room <b>https://t.me/groupnutyx</b> on the telegram network.
     <p>
-     <b>WEB site:</b> http://www.nutyx.org
+     <b>WEB site:</b> https://www.nutyx.org/en/
 
 
  <h2>FILES</h2>
@@ -473,7 +471,6 @@ Here are listed the configuration files mentioned in this manual. You may like t
 /etc/fstab,
 /etc/profile.d/i18n.sh,
 /var/log/install.log,
-/var/lib/pkg/nutyx-version,
 /var/lib/pkg/pkgadd.conf</b></pre>
   <h2>AUTHORS</h2>
     <p>
@@ -487,7 +484,7 @@ useradd(8), userdel(8)</pre>
 
  <h2>COPYRIGHT</h2>
     <pre class="output">
-Copyright (C) 2013 - 2021 Thierry Nuttens
+Copyright (C) 2013 - 2026 Thierry Nuttens
 
 This free document is published under the free license WTFPL - Do What The F*** You Want To Public License.
 ( http://www.wtfpl.net/ ) </pre>
