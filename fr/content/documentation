@@ -197,8 +197,8 @@
     </td>
     <td>
      Il est très facile de créer et utiliser une machine virtuelle avec QEMU.
-     Lorsque vous installez QEMU sur NuTyX, 2 scripts très utiles peuvent alors être utilisés: <b>configvm</b> et <b>startvm</b>.
-     Ces scripts rendent la vie très facile sur QEMU.
+     Lorsque vous installez QEMU sur NuTyX, un petit script très utile peut alors être utilisé: <b>setup-vm</b>.
+     Ce script rend la vie très facile sur QEMU.
     </td>
    </tr>
 
