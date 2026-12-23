@@ -1,45 +1,36 @@
-<h1>Dernière nouvelle 20-04-2026</h1>
+<h1>Dernière nouvelle 23-12-2026</h1>
 
- <h2>NuTyX 26.04.3 disponible avec cards 3.4.7</h2>
+ <h2>NuTyX 27.01.0 disponible avec cards 3.8.0</h2>
   <p>
-   Spiky et moi-même sommes heureux d'annoncer la nouvelle version de NuTyX 26.04.3 et cards 3.4.7 .
+   Spiky et moi-même sommes heureux d'annoncer la nouvelle version de NuTyX 27.01.0 et cards 3.8.0 .
  <h2>La version courte</h2>
   <ol>
-   <li>
-    Fichiers restant de sysV tous supprimés.
-   </li>
    <li>
     Installateur et initrd complètement repensés.
     Ils fonctionnent désormais avec l'aide de busybox, systemd et quelques outils supplémentaires.
    </li>
    <li>
-    3 ISO graphiques: XFCE, GNOME et KDE6.
+    4 ISO graphiques: XFCE, GNOME, COSMIC et KDE6.
    </li>
   </ol>
  <h2>La version longue</h2>
    <p>
-    Désormais, la distribution se concentre sur un seul système d'initialisation: systemd.
-   <p>
-    systemd 260 retire la compatibilitée avec sysV.
-   <p>
-    Le passage de sysV à systemd n'est plus possible.
-   <p>
-    D'autre part une installation neuve garde vos dossiers personnels.
+    Une installation neuve garde vos dossiers personnels.
 
  <h2>Installation</h2>
   <h3>Bon à savoir</h3>
    <p>
-    L'installation necessite 4 Gyga octets de RAM et un espace disque de 20 GB minimum pour le système.
+    L'installation necessite 4 Gyga octets de RAM et un espace disque de 30 GB minimum pour le système.
    <p>
     L'espace disque necessaire pour NuTyX varie selon votre usage.
-    20 GB est un bon compromis si vous décidez d'ajouter des flatpak.
+    40 GB est un bon compromis si vous décidez d'ajouter des flatpak.
     L'espace disque utilisée par ces derniers peut rapidement devenir gourmant.
 
   <h3>Méthodes d'installations</h3>
    <p>
     L'installation peut se faire en mode bios ou mode uefi. La détection se fait automatiquement.
    <p>
-    Si vous avez la chance de pouvoir installer en mode uefi, la taille de partition uefi peut être très petite.
+    Si vous avez la chance de pouvoir installer en mode uefi, la taille de partition uefi peut être très petite (1 MO).
     Attention toutes les machines n'acceptent pas une partition efi en dessous de 50 MO (virtualbox par ex.).
 
   <p>
@@ -49,7 +40,7 @@
     Dans le doute, faîtes une sauvegarde. ;)
    <p>
     L'installateur fonctionne de manière très simple et très directe:
-    Néanmoins, une installation suppose que les critères suivants soit remplis:
+    Néanmoins, une installation suppose que les critères suivants soient remplis:
     <ol>
      <li>
       Le disque cible est unique et totalement vierge cad qu'aucune table de partition existe.
@@ -92,7 +83,7 @@
      </li>
     </ol>
    <p>
-    L' ISO KDE6 est disponible sur <a href="downloads">la page de téléchargement.</a>
+    Les ISO sont disponible sur <a href="downloads">la page de téléchargement.</a>
 
   <h2>Mise à jour </h2>
    <p>
@@ -102,47 +93,49 @@ sudo shutdown -r 0</kbd></pre>
 
  <h2>Quoi de neuf</h2>
   <p>
-   glibc en 2.43, gcc 15.2.0, systemd en 260.1, curl en 8.19.0 .
+   glibc en 2.44, gcc 16.2.0, systemd en 262.2, curl en 8.24.0 .
   <p>
-   Le serveur graphique Xorg-server version 21.1.22.
+   Le serveur graphique Xorg-server version 26.1.0.
   <p>
-   la librairie Mesa 3D en 26.0.4
+   la librairie Mesa 3D en 26.3.2
   <p>
-   Wayland en 1.24.0
+   Wayland en 1.26.0
   <p>
-   Gtk4 4.22.2
+   Gtk4 4.24.2
   <p>
-   Qt 6.11.0
+   Qt 6.12.1
   <p>
-   Le pilote nvidia est mis à jour en version 595.58.03 .
+   Le pilote nvidia est mis à jour en version 620.85.02 .
   <p>
-   L'interpreteur Python est mis à jour en version 3.14.4 .
+   L'interpreteur Python est mis à jour en version 3.15.3 .
   <p>
    L'environnement de bureau XFCE est mis à jour en version 4.20.2 .
   <p>
    L'environnement de bureau GNOME est également mis à jour en version 50.1
   <p>
-   L'environnement de bureau KDE est disponible en Plasma 6.6.4, Framework 6.25.0 et les applications en 26.04.0 .
+   L'environnement de bureau KDE est disponible en Plasma 6.8.4, Framework 6.32.0 et les applications en 26.08.3 .
   <p>
-   Les navigateurs disponibles sont: Firefox 149.0.2 et Epiphany 50.3 .
+   Les navigateurs disponibles sont: Firefox 162.0.2 et Epiphany 50.3 .
   <p>
-   De nombreuses applications on été mise à jour également comme Telegram-desktop 6.7.6 ,
-   Thunderbird 140.9.1esr, Scribus 1.6.6, Libreoffice 26.2.2.2, Gimp 3.2.2, etc.
+   De nombreuses applications on été mise à jour également comme Telegram-desktop 7.5.4 ,
+   Thunderbird 162.0, Scribus 1.6.7, Libreoffice 26.8.3.1, Gimp 3.2.6, etc.
   <p>
    Les noyaux linux de support à long terme (LTS):
-   6.6.135, 6.12.82 et 6.18.23.
+   6.6.166, 6.12.123, 6.18.70 et 7.3.10.
   <p>
-   La dernière version stable du noyau linux 7.0 .
+   La dernière version stable du noyau linux 7.4 .
   <p>
    Les journaux de modifications des noyaux sont disponibles ici:
   <p>
-   <a href="https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.6.135">kernel 6.6.135 changelog</a>
+   <a href="https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.6.166">kernel 6.6.166 changelog</a>
   <p>
-   <a href="https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.82">kernel 6.12.82 changelog</a>
+   <a href="https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.123">kernel 6.12.123 changelog</a>
   <p>
-   <a href="https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.23">kernel 6.18.23 changelog</a>
+   <a href="https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.70">kernel 6.18.70 changelog</a>
   <p>
-   <a href="https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.0">kernel 7.0 changelog</a>
+   <a href="https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.10">kernel 7.3.10 changelog</a>
+  <p>
+   <a href="https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.4">kernel 7.4 changelog</a>
 
  <h2>Remerciements</h2>
   <p>

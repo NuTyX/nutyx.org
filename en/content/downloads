@@ -1,6 +1,6 @@
 <h1>Downloads</h1>
  <h2>Introduction</h2>
-   The current stable release of NuTyX is named <b>26.09</b>.
+   The current stable release of NuTyX is named <b>27.01</b>.
   <p>
    ISO images are available in "Rolling" releases.
   <p>
@@ -37,17 +37,82 @@
 
    <tr class="odd">
     <td class="url">
-     <a class="url" href="https://sourceforge.net/projects/nutyx/files/ISOs/NuTyX_x86_64-26.09.0-KDE6.iso"><img src="../graphics/downloads/kde.png" alt="logo kde"/><br/>KDE</a>
+     <a class="url" href="https://sourceforge.net/projects/nutyx/files/ISOs/NuTyX_x86_64-27.01.0-BASE.iso"><img src="../graphics/downloads/terminal.png" alt="logo base"/><br/>BASE</a>
+    <td>
+     <p>
+      The ISO contains a base system only.
+     <p>
+      kernel:  LTS kernel (7.3).
+     <p>
+      SHA1 64bits: a8bbb51b1ee261a4b3cff51c88ec9caffe52551e
+    <td>
+      Approx. 1.3 GB
+   </tr>
+
+
+
+   <tr class="even">
+    <td class="url">
+     <a class="url" href="https://sourceforge.net/projects/nutyx/files/ISOs/NuTyX_x86_64-27.01.0-XFCE4.iso"><img src="../graphics/downloads/xfce.png" alt="logo xfce"/><br/>XFCE</a>
+    <td>
+     <p>
+      The ISO contains a XFCE4 desktop.
+     <p>
+      kernel:  LTS kernel (7.3).
+     <p>
+      SHA1 64bits: 9b84db780067c5e93c3aa97ac0f630a6b8e790f8
+    <td>
+      Approx. 2.2 GB
+   </tr>
+
+
+
+   <tr class="odd">
+    <td class="url">
+     <a class="url" href="https://sourceforge.net/projects/nutyx/files/ISOs/NuTyX_x86_64-27.01.0-COSMIC.iso"><img src="../graphics/downloads/cosmic-settings.png" alt="logo cosmic"/><br/>COSMIC</a>
+    <td>
+     <p>
+      The ISO contains a COSMIC desktop.
+     <p>
+      kernel:  LTS kernel (7.3).
+     <p>
+      SHA1 64bits: eec08fb63d723bb8accca9c8581598c0cc83d05e
+    <td>
+      Approx. 2.9 GB
+   </tr>
+
+
+
+   <tr class="even">
+    <td class="url">
+     <a class="url" href="https://sourceforge.net/projects/nutyx/files/ISOs/NuTyX_x86_64-27.01.0-GNOME.iso"><img src="../graphics/downloads/gnome.png" alt="logo gnome"/><br/>GNOME</a>
+    <td>
+     <p>
+      The ISO contains a GNOME desktop.
+     <p>
+      kernel:  LTS kernel (7.3).
+     <p>
+      SHA1 64bits: 1e1a04ac6d9c278f06fc7575f500d1c4998ab700
+    <td>
+      Approx. 2.5 GB
+   </tr>
+
+
+  <tr class="odd">
+    <td class="url">
+     <a class="url" href="https://sourceforge.net/projects/nutyx/files/ISOs/NuTyX_x86_64-27.01.0-KDE6.iso"><img src="../graphics/downloads/kde.png" alt="logo kde"/><br/>KDE</a>
     <td>
      <p>
       The ISO contains a KDE6 desktop.
      <p>
-      kernel:  LTS kernel (6.18).
+      kernel:  LTS kernel (7.3).
      <p>
-      SHA1 64bits: f969ea319126ddcb98ae60e6ea59b611f0953822
+      SHA1 64bits: fcfc9c0358afe939aae114efd173c0bfae99a2ef
     <td>
       Approx. 3.2 GB
    </tr>
+
+
   </table>
 
 
@@ -101,7 +166,7 @@ sdc  8:0:0:0    disk TDKMedia Trans-It_Drive  PMAP 07991E033A9CAF0E usb</pre>
   <div class="important"><img alt="[Important]" src="../graphics/caution.gif" >
    The following command will delete all data that is on the USB key.
   </div>
-  <pre class="command"><kbd>dd if=/path/to/the/iso/NuTyX_x86_64-26.09.0-XFCE4.iso of=/dev/sdX status=progress
+  <pre class="command"><kbd>dd if=/path/to/the/iso/NuTyX_x86_64-27.01.0-XFCE4.iso of=/dev/sdX status=progress
 sync</kbd></pre>
    If you are using Windows:
   <p>
