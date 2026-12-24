@@ -377,17 +377,22 @@ rm $PKG/usr/share/info/dir
     All the <a href="dictionary#ID010">collections</a> that you want to use in your NuTyX can be specified in 3 ways:
      <ol>
       <li>
-       configuration example of <b>cli</b> collection in  binaries from a remote server.
+       configuration example of <b>apps</b> collection in  binaries from a remote server.
        This form is depreciate and won't be supported in the future.
-       <pre class="output">dir /var/lib/pkg/depot/cli|https://downloads.nutyx.org</pre>
+       <pre class="output">dir /var/lib/pkg/depot/apps|https://downloads.nutyx.org</pre>
       <li>
-       configuration example of <b>cli</b> in local collection
-       <pre class="output">dir /home/thierry/www/x86_64/systemd/cli</pre>
+       configuration example of <b>kernels</b> in local collection
+       <pre class="output">dir /home/thierry/www/nutyx/x86_64/kernels</pre>
       <li>
-       another example of <b>gui</b> local collection with cards 3.x
-       <pre class="output">collection gui
-depot  /home/thierry/www/x86_64/systemd</pre>
+       another example of <b>xfce</b> local collection with cards 3.x
+       <pre class="output">collection xfce
+depot  /home/thierry/www/nutyx/x86_64</pre>
      </ol>
+    <p>
+     <div class="important">
+      The <b>os</b> collection is mandatory.
+      NEVER specify the <b>os</b> collection in cards.conf configuration file.
+     </div>
     <p>
      You can find more information by reading the cards.conf manual
      <pre class="command"><kbd>man cards.conf</kbd></pre>     

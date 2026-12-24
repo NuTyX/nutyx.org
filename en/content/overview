@@ -100,11 +100,11 @@ My vision of Linux changed radically when I discovered the LFS project.
 
 <h3>4.1 NuTyX packages are organized into collections.</h3>
 
- Three collections form the heart of the system:
+ One collection form the heart of the system:
 <p>
- - base, cli and gui.
+ - os.
 <p>
- The cli-extra and gui-extra collections, as their names suggest, make up the set of command-line (cli-extra) and graphical (gui-extra) extra packages.
+ The kde and gnome collections, as their names suggest, make up the <b>kde6</b> desktop and <b>gnome</b> desktop.
 <p>
  The packages consist of base packages and sub-packages.
  The subpackages are classified by group:
@@ -221,13 +221,10 @@ sys 0m1.230s
 The collections are interdependent but independent of each other.
 <p>
  It is quite possible to choose some of the collections available in binary and to create your own collections at the same time.
- Only the base collection is really essential.
+ Only the base collection <b>os</b> is mandatory.
 <p>
  The other collections are free to use.
- A hierarchy nevertheless exists: The "gui" collection depends on the collection of the "cli" collection which itself depends on the "base" collection.
-<p>
- At the same time, the cli-extra collection depends on the "cli" collection which depends on...
- and the "gui-extra" collection will depend on the "gui" collection which depends on...
+ They all depends on the "os" collection.
 <p>
  The mybld script is sufficient for binary package management.
 <p>

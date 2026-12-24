@@ -96,11 +96,11 @@ Pour les  débutants, plusieurs ISO (XFCE4, KDE6, GNOME, ...) prêtes à install
 
 <h3>4.1 Les paquets de NuTyX sont organisé en collections.</h3>
 
- Trois collections constituent le cœur du système :
+ Une collection constitue le cœur du système :
 <p>
- - base, cli et gui.
+ - os.
 <p>
- Les collections cli-extra et gui-extra comme leur nom l’indique, constituent l’ensemble de paquets extra en ligne de commande (cli-extra) et en graphique (gui-extra).
+ Les collections gnome, kde comme leur nom l’indique, constituent l’ensemble de paquets pour un bureau <b>gnome</b> et <b>kde6</b>.
 <p>
  Les paquets sont constitués de paquets de base et de sous paquets.
  Les sous-paquets sont classés par groupe :
@@ -217,13 +217,11 @@ sys     0m1.230s
 Les collections sont interdépendantes mais indépendantes les une des autres.
 <p>
  Il est tout à fait possible de choisir une partie des collections disponibles en binaires et de se créer par la même occasion ses propres collections.
- Seule la collection de base est vraiment indispensable.
+ Seule la collection de base <b>os</b> est vraiment indispensable.
 <p>
  Les autres collections sont libre d’utilisation.
  Une hierarchie néanmoins existe:
- La collection «gui» dépend de la collection de la collection «cli» qui elle-même dépend de la collection «base».
-<p>
- Parallèlement la collection cli-extra dépend de la collection «cli» qui dépende de... et la collection «gui-extra» dépendra de la collection «gui» qui elle dépend de ...
+ Toutes les autres collections dépendent de la collection «os».
 <p>
  Le script mybld suffit pour la gestion des paquets binaires.
 <p>

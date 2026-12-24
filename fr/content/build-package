@@ -366,17 +366,22 @@ rm $PKG/usr/share/info/dir
      Toutes les <a href="dictionary#ID010">collections</a> que vous souhaitez utiliser dans votre NuTyX peuvent y être spécifiées sous 3 formes possibles:
      <ol>
       <li>
-        exemple de configuration de la collection <b>cli</b> en binaires depuis un serveur de dépot distant.
+        exemple de configuration de la collection <b>apps</b> en binaires depuis un serveur de dépot distant.
         Cette forme est dépréciée et ne sera plus supportée dans le futur.
-        <pre class="output">dir /var/lib/pkg/depot/cli|https://downloads.nutyx.org</pre>
+        <pre class="output">dir /var/lib/pkg/depot/apps|https://downloads.nutyx.org</pre>
       <li>
-        exemple de configuration de la collection <b>cli</b> en collection locale
-        <pre class="output">dir /home/thierry/www/x86_64/systemd/cli</pre>
+        exemple de configuration de la collection <b>kernels</b> en collection locale
+        <pre class="output">dir /home/thierry/www/nutyx/x86_64//kernels</pre>
       <li>
-        autre exemple de configuration de la collection <b>gui</b> en collection locale sous cartds 3.x
-        <pre class="output">collection gui
-depot /home/thierry/www/x86_64/systemd</pre>
+        autre exemple de configuration de la collection <b>xfce</b> en collection locale sous cartds 3.x
+        <pre class="output">collection xfce
+depot /home/thierry/www/nutyx/x86_64</pre>
      </ol>
+    <p>
+     <div class="important">
+      La collection <b>os</b> étant mandataire.
+      Il ne faut JAMAIS spécifier la collection <b>os</b> dans le fichier de configuration cards.conf.
+     </div>
     <p>
      Vous trouverez plus d'informations en consultant le manuel de cards.conf
      <pre class="command"><kbd>man cards.conf</kbd></pre>
