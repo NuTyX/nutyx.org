@@ -16,19 +16,22 @@
 
   <h3>Get the GIT project</h3>
    <p>
+    Let's create a directory where all the git repository will be placed.
+    You can name this directory as you like:
+    <pre class="command_user"><kbd>mkdir -p git-nutyx-stable
+cd git-nutyx-stable</kbd></pre>
+   <p>
     We start by cloning the GIT project containing all the NuTyX recipes:
-    <pre class="command_user"><kbd>git clone -b &ltbranch&gt https://github.com/NuTyX/x86_64.git &ltbranch&gt</kbd></pre>
-    The variable &ltbranch&gt can be: <i>systemd</i> as value.
+    <pre class="command_user"><kbd>git clone -b &ltbranch&gt https://github.com/NuTyX/os.git &ltbranch&gt</kbd></pre>
+    The variable &ltbranch&gt can be: <i>stable</i> or <i>testing</i> as value.
     <p>
-    Once the GIT project in place, we move to the root of it,
-    indeed the command <i><b>mybld</b></i> uses information from the GIT
+    The command <i><b>mybld</b></i> uses information from the GIT
     (VERSION, USERNAME, EMAIL, etc).
+
   <h3>Go to the root of the project</h3>
    The GIT project is cloned.
-   We need to go to the root of it.
-   <pre class="command_user"><kbd>cd &ltbranch&gt</kbd></pre>
    <div class="important">
-    From now on all the followings commands are launched from the actual folder.
+    From now on all the followings commands are launched from the actual folder: <b>git-nutyx-stable</b>.
    </div>
   <h3>Setup my name and email</h3>
    This step is necessary if you want to share your new packages, indeed,
@@ -60,24 +63,29 @@ git config --global user.email "james@nutyx.org"</kbd></pre>
        Collection(s) to retrieve
      <tr class="even">
       <td>
-       base
+       os
       <td>
-       base
+       os
      <tr class="odd">
       <td>
-       cli
+       apps
       <td>
-       base cli
+       os apps
      <tr class="even">
       <td>
-       gui
+       kernels
       <td>
-       base cli gui
+       os kernels
      <tr class="odd">
       <td>
-       gui-extra
+       kde
       <td>
-       base cli gui gui-extra
+       os kde
+     <tr class="even">
+      <td>
+       xxxx
+      <td>
+       os xxxx
     </table>
 
   <h3>Retrieving binaries collections</h3>
@@ -86,8 +94,8 @@ git config --global user.email "james@nutyx.org"</kbd></pre>
     <pre class="command_user"><kbd>mybld -s name_of_collection</kbd></pre>
     to retrieve the collection(s) needed.
    <p> 
-    For example, to use the <i>gui</i> collection, run the command:
-    <pre class="command_user"><kbd>for i in base cli gui; do mybld -s $i;done</kbd></pre>
+    For example, to use the <i>apps</i> collection, run the command:
+    <pre class="command_user"><kbd>for i in os apps; do mybld -s $i;done</kbd></pre>
    <p>
     You can specify a custom address and version in the <b>~/.mybld</b> configuration file
     via the <b>URL</b> and <b>VERSION</b> variables.
@@ -138,14 +146,14 @@ Type exit when finish.
        /DEPOT
      <tr class="odd">
       <td>
-       The cli-extra collection DEPOT
+       The os collection DEPOT
       <td>
-       /DEPOT/cli-extra
+       /DEPOT/os
      <tr class="even">
       <td>
        The nftables Pkgfile
       <td>
-       /mybld/systemd/cli-extra/nftables/Pkgfile
+       /mybld/git-nutyx-stable/os/nftables/Pkgfile
      <tr class="odd">
       <td>
        The sources files
@@ -190,7 +198,7 @@ cards 3.1.0 create:
 
   <h3>Fix the issue</h3>
    We can now fix the issue by adjusting the deps:
-   <pre class="command"><kbd>cards install libnftnl libnftnl.devel</kbd></pre>
+   <pre class="command"><kbd>cards install libnftnl</kbd></pre>
    We go to the working directory and we give another try :
    <pre class="command"><kbd>cd /tmp/work/src/nftables-0.9.7
  ./configure --prefix=/usr \
@@ -218,7 +226,7 @@ install -Dm644 ../nftables.conf "$PKG/etc/nftables/nftables.conf"</kbd></pre>
  
   <h3>Packing up</h3>
   when Pkgfile is complete, we can go back to the Pkgfile directory and use the command pkgmk -po to finish the job:
-  <pre class="command"><kbd>cd /mybld/systemd/cli-extra/nftables/
+  <pre class="command"><kbd>cd /mybld/git-nutyx-stable/os/nftables/
 pkgmk -po</kbd></pre>
  <h2>Help</h2>
   <p>

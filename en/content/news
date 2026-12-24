@@ -2,16 +2,22 @@
 
  <h2>NuTyX 27.01.0 available with cards 3.8.0</h2>
   <p>
-   Spiky and me are happy to announce the new version of NuTyX 28.01.0 and cards 3.8.0 .
+   Spiky and me are happy to announce the new version of NuTyX 27.01.0 and cards 3.8.0 .
 <h2>What's new ?</h2>
   <ol>
    </li>
    <li>
-    Installer and initrd completly review.
-    They now works with busybox, systemd and a couple of extras tools.
+    NuTyX will celebrate its 20th anniversary in the new year, 2027.
    </li>
    <li>
+    A new LTS kernel 7.3.
+   <li>
+    A new COSMIC ISO
+   <li>
     4 ISO graphics: XFCE, GNOME, COSMIC and KDE6.
+   </li>
+   <li>
+    1 BASE ISO without graphical interface.
    </li>
   </ol>
 

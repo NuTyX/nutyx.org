@@ -4,40 +4,32 @@
   <p>
    Under NuTyX, a set of packages is held in a collection.
   <p>
-   They are 2 officials collections on NuTyX.
+   There is 1 official mandatory collection on NuTyX.
      
  <h2>Definition</h2>
    Under NuTyX, a collection is a set of recepts and binaries packages.
    This set provide certain functionalities.
-   These functionalities are organised as follows:
+   These functionalities are organised in two layers:
    <ul>
     <li>
-     Librairies and utilities for a command line interface (cli)
+     The operating system: os
     <li>
-     Librairies and utilities for a graphical user interface (gui)
+     Applications, kernels, Desktops like kde, gnome, etc and precompiled binaries.
    </ul>
-
- <h2>Collections management via cards</h2>
-   Because of their concept, each collection contains it's own meta-data files.
-   When adding / removing a package from a collection, only the meta-data files of this collection will need to be modified.
-   This property offers maximum flexibility to the users and to the Package manager.
 
   <h2>Collections hierachy</h2>
    The hierachy of collections is very simple. 
    <p>
-     <i>gui</i> depends on <i>cli</i>.
-   <p>
-     All other collections will depend on <i>gui</i> which depend on <i>cli</i>.
+     All the collections will depend on <i>os</i> which is the mandatory collection.
 
  <h2>The groups of collection</h2>
-  <h3>A. The core system collections</h3>
+  <h3>A. The core system collection</h3>
    <p>
-    The collections consisting of the core system are:
+    The collection consisting of the core system is:
     <ul>
      <li>
-      cli
-     <li>
-      gui
+      os
+     </li>
     </ul>
 
   <h3>B. The others collections</h3>
@@ -47,7 +39,7 @@
     <li>
      kernels
     <li>
-     ncbu
+     apps
     <li>
      kde
     <li>
@@ -55,7 +47,9 @@
     <li>
      gnome
     <li>
-    xfce
+     xfce
+    <li>
+     ncbu
  </ul>
    
  <h2>And now ?</h2>

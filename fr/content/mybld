@@ -14,20 +14,24 @@
    <pre class="command_user"><kbd>get rsync git</kbd></pre>
 
   <h3>Les recettes du projet GIT</h3>
-   On  commence par cloner le projet GIT contenant toutes les recettes des paquets 64 bits de la NuTyX:
-   <pre class="command_user"><kbd>git clone -b &ltbranch&gt https://github.com/NuTyX/x86_64.git &ltbranch&gt</kbd></pre>
-   La variable &ltbranch&gt peut prendre la valeur actuelle: <i>systemd</i>.
    <p>
-   Une fois le projet GIT en place, on se déplace à la racine de celui-ci,
-   en effet la commande <i><b>mybld</b></i> utilise des information du GIT
+    Commençons par cérer un dossier où tous les projets git seront stockés.
+    Vous pouvez utiliser n'importe quel nom pour le dossier:
+    <pre class="command_user"><kbd>mkdir -p git-nutyx-stable
+cd git-nutyx-stable</kbd></pre>
+   <p>
+    On  commence par cloner le projet GIT contenant toutes les recettes des paquets 64 bits de la NuTyX:
+   <pre class="command_user"><kbd>git clone -b &ltbranch&gt https://github.com/NuTyX/os.git &ltbranch&gt</kbd></pre>
+   La variable &ltbranch&gt peut prendre les valeurs: <i>stable</i> ou <i>testing</i>.
+   <p>
+    Une fois le projet GIT en place, on se déplace à la racine de celui-ci,
+    en effet la commande <i><b>mybld</b></i> utilise des information du GIT
    (VERSION, USERNAME, EMAIL, etc).
 
   <h3>Aller à la racine du projet</h3>
    Le projet GIT est cloné.
-   Il faut maintenant se rendre à la racine de celui-ci.
-   <pre class="command_user"><kbd>cd  &ltbranch&gt</kbd></pre>
    <div class="important">
-    Désormais toutes les commandes qui suivent doivent être effectuées depuis le dossier actuel.
+    Désormais toutes les commandes qui suivent doivent être effectuées depuis le dossier actuel:<b>git-nutyx-stable</b>
    </div>
    
   <h3>Configurer son nom et email</h3>
@@ -59,32 +63,37 @@ git config --global user.email "francois@nutyx.org"</kbd></pre>
        Collection(s) à récupérer
      <tr class="even">
       <td>
-       base
+       os
       <td>
-       base
+       os
      <tr class="odd">
       <td>
-       cli
+       kernels
       <td>
-       base cli
+       os kernels
      <tr class="even">
       <td>
-       gui
+       apps
       <td>
-       base cli gui
+       os apps
      <tr class="odd">
       <td>
-       gui-extra
+       kde
       <td>
-       base cli gui gui-extra
+       os kde
+     <tr class="event">
+      <td>
+       xxxx
+      <td>
+       os xxxx
     </table>
 
   <h3>Les collections en binaires</h3>
    En fonction de la collections choisie, lancer la commande:
    <pre class="command_user"><kbd>mybld -s nom_de_collection</kbd></pre> afin de récupérer la (les) collection(s) nécessaire(s).
   <p>
-   Par exemple, pour une utilisation de la collection <i>gui</i>, lancer la commande:
-   <pre class="command_user"><kbd>for i in base cli gui; do mybld -s $i;done</kbd></pre>
+   Par exemple, pour une utilisation de la collection <i>apps</i>, lancer la commande:
+   <pre class="command_user"><kbd>for i in os apps; do mybld -s $i;done</kbd></pre>
   <p>
    Il est possible de spécifier une adresse et une version personnalisées
    dans le fichier de configuration <i><b>~/.mybld</b></i>
@@ -139,12 +148,12 @@ Type exit when finish.
       <td>
        Le DEPOT binaire de la collection cli-extra
       <td>
-       /DEPOT/cli-extra
+       /DEPOT/os
      <tr class="even">
       <td>
        Le Pkgfile de nftables
       <td>
-       /mybld/systemd/cli-extra/nftables/Pkgfile
+       /mybld/git-nutyx-stable/os/nftables/Pkgfile
      <tr class="odd">
       <td>
        Les fichiers sources
@@ -189,7 +198,7 @@ cards 3.1.0 create:
 
   <h3>Corriger l'erreur</h3>
    On peut maintenant corriger l'erreur en ajustant les dépendances:
-   <pre class="command"><kbd>cards install libnftnl libnftnl.devel</kbd></pre>
+   <pre class="command"><kbd>cards install libnftnl</kbd></pre>
    Nous allons donc dans le dossier de travail et essayons à nouveau:
    <pre class="command"><kbd>cd /tmp/work/src/nftables-0.9.7
  ./configure --prefix=/usr \
@@ -217,7 +226,7 @@ install -Dm644 ../nftables.conf "$PKG/etc/nftables/nftables.conf"</kbd></pre>
  
   <h3>Empaqueter</h3>
   Lorsque toutes les commandes du Pkgfile ont été tapé, on peut alors se rendre dans le dossier du Pkgfile et utiliser la commande pkgmk -po pour finir le paquet:
-  <pre class="command"><kbd>cd /mybld/systemd/cli-extra/nftables/
+  <pre class="command"><kbd>cd /mybld/git-nutyx-stable/os/nftables/
 pkgmk -po</kbd></pre>
  <h2>Aide</h2>
   <p>
