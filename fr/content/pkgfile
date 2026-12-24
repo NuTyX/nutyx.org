@@ -66,7 +66,7 @@
   <h3>PKGMK_COLLECTIONS</h3>
     Tableau permettant à 'pkgmk' de trouver les dépendances automatiquement dans les dossiers.
    <br>
-    Valeurs possibles: (base cli cli-extra gui gui-extra <votre_collection>)
+    Valeurs possibles: (os <votre_collection>)
 
   <h3>PKGMK_DEPENDS</h3>
     Tableau permettant à 'pkgmk' d'installer les dépendances circulaires.
@@ -329,7 +329,7 @@ make DESTDIR=$PKG install
     <li>
      Il peut contenir les 26 lettres a à z, les 10 chiffres 0 à 9, et les trois symboles -, _ et +
     </ul>
-     Exemple: /home/thierry/testing/gui/xorg-server
+     Exemple: /home/thierry/git-nutyx-testing/os/xorg-server
     <br>
       Ici le nom du paquet DOIT être <i><b>xorg-server</b></i>
 

@@ -139,15 +139,15 @@
       When you install a base system from the MINI ISO or with the installation <a href="#ID050">scripts</a>,
       you install the <i>base</i> <a href="#ID010">collection</a>.
      <br><br>
-      The <i>gui</i> <a href="#ID010">collection</a>, for example, allows you to install a graphical user interface.
+      The <i>kde</i> <a href="#ID010">collection</a>, for example, allows you to install a KDE graphical user interface.
       For such a graphical user interface, you can choose your favorite windows manager.
      <br><br>
-      Under NuTyX, we currently have the <i>base</i>, <i>cli</i> (command-line interface), <i>cli-extra</i>, <i>gui</i> and <i>gui-extra</i> <a href="#ID010">collections</a>.
+      Under NuTyX, we currently have the <i>os</i>, <i>apps</i> (applications), <i>kernels</i>, <i>kde</i>, <i>gnome</i>, etc <a href="#ID010">collections</a>.
      <br><br>
        Even if it's not realy usefull, it's possible to install a collection.
        For example the command:
-       <pre class="command_user"><kbd>get gui</kbd></pre>
-       will install the complete <a href="http://www.nutyx.org/en/?type=col&branch=systemd&arch=x86_64&searchpkg=gui">gui collection</a> and all the dependencies.
+       <pre class="command_user"><kbd>get apps</kbd></pre>
+       will install the complete <a href="http://www.nutyx.org/en/?type=col&branch=systemd&arch=x86_64&searchpkg=apps">gui collection</a> and all the dependencies.
 
     <a name='ID030'></a>
     <h2>A category of packages</h2>

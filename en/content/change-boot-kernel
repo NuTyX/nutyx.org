@@ -5,24 +5,20 @@
         <p> 
             To list them : 
             <pre class="command_user"><kbd>cards search kernel</kbd></pre>
-            <pre class="output">(cli-extra) kernel-419 4.19.223 The 4.19 longterm support Linux Kernel version
+            <pre class="output">(kernels) kernel-66 6.6.223 The 6.6 longterm support Linux Kernel version
 ...
-(cli-extra) kernel-54 5.4.169 The 5.4 longterm support Linux Kernel version
+(kernels) kernel-612 6.12.123 The 6.12 longterm support Linux Kernel version
 ...
-(cli-extra) kernel-510 5.10.89 The 5.10 longterm support Linux Kernel version 
+(kernels) kernel-618 6.18.72 The 6.18 longterm support Linux Kernel version 
 ...
-(cli-extra) kernel-515 5.15.12 The 5.15 longterm support Linux Kernel version
-..
-(cli-extra) kernel-61 6.1.8 The 6.1 longterm support Linux Kernel version
-..
-(cli-extra) kernel-66 6.6.2 The 6.6 longterm support Linux Kernel version
+(kernels) kernel-73 7.3.11 The 7.3 longterm support Linux Kernel version
 ..</pre>
         <p> 
-            For this example, we are going to use the "kernel-419".
+            For this example, we are going to use the "kernel-73".
     <h2>Kernel installation</h2>
         <p> 
-            To install the kernel (4.19) :
-            <pre class="command_user"><kbd>sudo cards install kernel-419</kbd></pre>
+            To install the kernel (7.3) :
+            <pre class="command_user"><kbd>sudo cards install kernel-73</kbd></pre>
         <p> 
             More information about cards commands :
             <a href ='base-commands'>base commands</a>
@@ -34,16 +30,18 @@
             Edit the <i>menuentry</i> function.
         <p> 
             By default the kernel is defined by this line :
-            <pre class="output">linux	/boot/kernel-stable root=/dev/nvme0n1p3 ro quiet verbose=no</pre>
+            <pre class="output">linux	/boot/kernel-stable root=/dev/nvme0n1p3 ro quiet verbose=no
+initrd /boot/initrd-stable</pre>
         <p> 
             <i>/boot/kernel-stable</i> indicates that the stable version of the kernel will be used.
         <p> 
             You have to modify <b>kenerl-stable</b> by the kernel that you want to use.
         <p>
-            In this example <b>kernel-stable</b> with <b>kernel-419</b>.
-            <pre class="output">linux	/boot/kernel-419 root=/dev/nvme0n1p3 ro quiet verbose=no</pre>
+            In this example <b>kernel-stable</b> with <b>kernel-73</b>.
+            <pre class="output">linux	/boot/kernel-73 root=/dev/nvme0n1p3 ro quiet verbose=no
+initrd /boot/initrd-73</pre>
         <p> 
             Then, save the file and reboot, you can then check by opening a terminal and type the command:
             <pre class="command_user"><kbd>uname -r</kbd></pre>
-            <pre class="output">4.19.223-NuTyX-419</pre>
+            <pre class="output">7.13.11-1-nutyx</pre>
             to verify if it succed.

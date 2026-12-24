@@ -5,25 +5,21 @@
         <p> 
             Pour les lister : 
             <pre class="command_user"><kbd>cards search kernel</kbd></pre>
-            <pre class="output">(cli-extra) kernel-419 4.19.223 The 4.19 longterm support Linux Kernel version
+            <pre class="output">(kernels) kernel-66 6.6.223 The 6.6 longterm support Linux Kernel version
 ...
-(cli-extra) kernel-54 5.4.169 The 5.4 longterm support Linux Kernel version
+(kernels) kernel-612 6.12.123 The 6.12 longterm support Linux Kernel version
 ...
-(cli-extra) kernel-510 5.10.89 The 5.10 longterm support Linux Kernel version
+(kernels) kernel-618 6.18.72 The 6.18 longterm support Linux Kernel version
 ...
-(cli-extra) kernel-515 5.15.12 The 5.15 longterm support Linux Kernel version
-..
-(cli-extra) kernel-61 6.1.8 The 6.1 longterm support Linux Kernel version
-..
-(cli-extra) kernel-66 6.6.1 The 6.6 longterm support Linux Kernel version
+(kernels) kernel-73 7.3.11 The 7.3 longterm support Linux Kernel version
 ..</pre>
 
         <p> 
-            Ici nous utiliserons le kernel-419 pour l'exemple.
+            Ici nous utiliserons le kernel-66 pour l'exemple.
     <h2>Installation d'un kernel</h2>
         <p> 
-            L'installation d'un kernel se fera à l'aide de cette commande (exemple pour le 4.19):
-            <pre class="command_user"><kbd>sudo cards install kernel-419</kbd></pre>
+            L'installation d'un kernel se fera à l'aide de cette commande (exemple pour le 7.3):
+            <pre class="command_user"><kbd>sudo cards install kernel-73</kbd></pre>
         <p> 
             Pour plus d'information sur la manière de gérer les paquets sous nutyx :
             <a href ='base-commands'>commande de base</a>
@@ -35,16 +31,18 @@
             C'est donc la fonction <i>menuentry</i> qu'il va falloir éditer.
         <p> 
             Par défaut le kernel est définit via cette ligne : 
-            <pre class="output">linux	/boot/kernel-stable root=/dev/nvme0n1p3 ro quiet verbose=no</pre>
+            <pre class="output">linux	/boot/kernel-stable root=/dev/nvme0n1p3 ro quiet verbose=no
+initrd /boot/initrd-stable</pre>
         <p> 
             <i>/boot/kernel-stable</i> indique donc a GRUB qu'il doit lancer le kernel portant ce nom. 
         <p> 
             C'est donc <b>kernel-stable</b> qu'il va falloir modifier.
         <p>
-            Dans notre cas, on remplacera <b>kernel-stable</b> avec <b>kernel-419</b>.
-            <pre class="output">linux	/boot/kernel-419 root=/dev/nvme0n1p3 ro quiet verbose=no</pre>
+            Dans notre cas, on remplacera <b>kernel-stable</b> avec <b>kernel-73</b>.
+            <pre class="output">linux	/boot/kernel-73 root=/dev/nvme0n1p3 ro quiet verbose=no
+initrd /boot/initrd-73</pre>
         <p> 
             Après enregistrement et reboot, il est possible d'ouvrir un terminal et de lancer la commande:
             <pre class="command_user"><kbd>uname -r</kbd></pre>
-            <pre class="output">4.19.223-NuTyX-419</pre>
+            <pre class="output">7.3.11-1-nutyx</pre>
             afin de vérifier si la manipulation a bien fonctionnée.

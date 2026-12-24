@@ -86,18 +86,18 @@
       Une collection regroupe un ensemble de <a href="#ID005">paquets</a> qui constitue un ensemble de fonctionnalités.
      <br><br>
       Losque vous installez le système de base depuis l'ISO MINI ou depuis le <a href="#ID050">script</a>,
-      vous installez la <a href="http://nutyx.org/fr/?branch=fixed&arch=x86_64&searchpkg=base">collection base</a>.
+      vous installez la <a href="http://nutyx.org/fr/?branch=fixed&arch=x86_64&searchpkg=os">collection os</a>.
      <br><br>
-      Par exemple, la <a href="http://nutyx.org/fr/?branch=fixed&arch=x86_64&searchpkg=gui">collection gui</a>
+      Par exemple, la <a href="http://nutyx.org/fr/?branch=fixed&arch=x86_64&searchpkg=apps">collection apps</a>
       permet d'avoir une inteface utilisateur graphique.
       Sur cette interface graphique, on choisira son gestionnaire de fenêtres favori.
      <br><br>
-      Sous NuTyX, nous avons les <a href="#ID010">collections</a> <i>base</i>, <i>cli</i> (interface de ligne de commande), <i>cli-extra</i>, <i>gui</i> et <i>gui-extra</i>.
+      Sous NuTyX, nous avons les <a href="#ID010">collections</a> <i>os</i>, <i>apps</i> (applications), <i>kernels</i>, <i>kde</i>, <i>gnome</i>, etc.
      <br><br>
       Même si cela n'a pas grand intérêt, il est possible d'installer une collection.
       Par exemple, la commande:
-      <pre class="command_user"><kbd>get gui</kbd></pre>
-      installera  <a href="http://www.nutyx.org/fr/?type=col&branch=systemd&arch=x86_64&searchpkg=gui">tous les paquets de la collection gui</a> ainsi que leurs dépendances respectives.
+      <pre class="command_user"><kbd>get apps</kbd></pre>
+      installera  <a href="http://www.nutyx.org/fr/?type=col&branch=systemd&arch=x86_64&searchpkg=apps">tous les paquets de la collection apps</a> ainsi que leurs dépendances respectives.
 
     <a name='ID030'></a>
     <h2>Une catégorie de paquets</h2>

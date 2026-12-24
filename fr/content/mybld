@@ -146,7 +146,7 @@ Type exit when finish.
        /DEPOT
      <tr class="odd">
       <td>
-       Le DEPOT binaire de la collection cli-extra
+       Le DEPOT binaire de la collection os
       <td>
        /DEPOT/os
      <tr class="even">
@@ -192,7 +192,7 @@ Alternatively, you may set the environment variables
  to avoid the need to call pkg-config.
 See the pkg-config man page for more details.
 =======> ERROR: Building 
- '/DEPOT/cli-extra/nftables/nft....cards.tar.xz' failed.
+ '/DEPOT/os/nftables/nft....cards.tar.xz' failed.
 cards 3.1.0 create:
   could not parse Pkgfile: While running 'build()'</pre>
 

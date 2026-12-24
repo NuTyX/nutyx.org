@@ -66,7 +66,7 @@
   <h3>PKGMK_COLLECTIONS</h3>
     Table allowing 'pkgmk' to find dependencies automatically in folders.
    <br>
-    Possible values: (base cli cli-extra gui gui-extra <your_collection>)
+    Possible values: (os <your_collection>)
 
   <h3>PKGMK_DEPENDS</h3>
     Table allowing 'pkgmk' to install circular dependencies .
@@ -327,7 +327,7 @@ make DESTDIR=$PKG install
      <li>
       It can contain the 26 letters a to z, the 10 numbers 0 to 9, and the three symbols -, _ and +
     </ul>
-       Example: /home/thierry/testing/gui/xorg-server
+       Example: /home/thierry/git-testing-nutyx/os/xorg-server
      <br>
        Here the package name MUST be <i><b>xorg-server</b></i>
 
