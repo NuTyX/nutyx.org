@@ -117,9 +117,6 @@
     <a name='ID040'></a>
     <h2>Le système de base</h2>
       Le système de base de NuTyX est constitué d'un ensemble minimum de <a href="#ID005">paquets</a> qui ne sera JAMAIS supprimé.
-     <br><br>
-      La liste des <a href="#ID005">paquets</a> à garder lors du retour à un système de base est définie
-      dans le fichier <i>/etc/cards.conf</i>. Le mot clé en début de ligne est: <i>base</i>.
 
     <a name='ID050'></a>
     <h2>Un script</h2>

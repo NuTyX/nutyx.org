@@ -21,7 +21,7 @@
 cd git-nutyx-stable</kbd></pre>
    <p>
     On  commence par cloner le projet GIT contenant toutes les recettes des paquets 64 bits de la NuTyX:
-   <pre class="command_user"><kbd>git clone -b &ltbranch&gt https://github.com/NuTyX/os.git &ltbranch&gt</kbd></pre>
+   <pre class="command_user"><kbd>git clone -b &ltbranch&gt https://github.com/NuTyX/os.git</kbd></pre>
    La variable &ltbranch&gt peut prendre les valeurs: <i>stable</i> ou <i>testing</i>.
    <p>
     Une fois le projet GIT en place, on se déplace à la racine de celui-ci,

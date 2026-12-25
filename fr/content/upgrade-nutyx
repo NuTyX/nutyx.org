@@ -32,7 +32,7 @@
    Ce tutoriel propose 2 méthodes.
    <h3>Méthode 1</h3>
     Copiez-Collez les lignes ci-dessous en prenant soin de remplacer le nom de l'utilisateur (ici <b><i>jp</i></b>) par le votre:
-    <pre class="command_user"><kbd>echo "%hourly 27,57 DISPLAY=:0.0  /sbin/upgrade-nutyx" | sudo tee -a /var/spool/fcron/jp.orig</kbd></pre>
+    <pre class="command_user"><kbd>echo "%hourly 27,57 DISPLAY=:0.0  /usr/bin/upgrade-nutyx" | sudo tee -a /var/spool/fcron/jp.orig</kbd></pre>
     <pre class="output">[sudo] Mot de passe de jp :</pre>
     <pre class="command_user"><kbd>sudo chown fcron:fcron /var/spool/fcron/jp.orig</kbd></pre>
     <pre class="command_user"><kbd>sudo chmod 640 /var/spool/fcron/jp.orig</kbd></pre>
@@ -43,9 +43,9 @@ fcron is not running :
   modifications will be taken into account at it's next execution.</pre>
    <h3>Méthode 2</h3>
     Si vous êtes familié avec l'éditeur <b>vi</b> et <b>fcrontab</b>, vous pouvez les utiliser ensemble avec la commande ci-dessous pour créer votre tâche automatique:
-    <pre class="command_user"><kbd>sudo EDITOR=/sbin/vi fcrontab -u jp -e</kbd></pre>
+    <pre class="command_user"><kbd>sudo EDITOR=/usr/bin/vi fcrontab -u jp -e</kbd></pre>
     Insérez cette ligne:
-    <pre class="output">%hourly 27,57 DISPLAY=:0.0  /sbin/upgrade-nutyx</pre>
+    <pre class="output">%hourly 27,57 DISPLAY=:0.0  /usr/bin/upgrade-nutyx</pre>
     Si vous le souhaitez, vous pouvez également initier une recherche de mise à jour au démarrage de la machine. 
     Il existe une documentation très complète sur le net pour la configuration de fcrontab.
  <h2>Premier lancement de upgrade-nutyx</h2>

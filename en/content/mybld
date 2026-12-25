@@ -22,7 +22,7 @@
 cd git-nutyx-stable</kbd></pre>
    <p>
     We start by cloning the GIT project containing all the NuTyX recipes:
-    <pre class="command_user"><kbd>git clone -b &ltbranch&gt https://github.com/NuTyX/os.git &ltbranch&gt</kbd></pre>
+    <pre class="command_user"><kbd>git clone -b &ltbranch&gt https://github.com/NuTyX/os.git</kbd></pre>
     The variable &ltbranch&gt can be: <i>stable</i> or <i>testing</i> as value.
     <p>
     The command <i><b>mybld</b></i> uses information from the GIT

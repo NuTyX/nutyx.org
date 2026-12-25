@@ -18,6 +18,7 @@
    <p>
     NuTyX propose les interfaces graphiques 
    <a href="https://www.gnome.org">GNOME</a>,
+   <a href="https://system76.com/cosmic">COSMIC</a>,
    <a href="https://www.kde.org">KDE6</a> 
    et <a href="https://www.xfce.org">XFCE4</a> en binaires.
    <p>
@@ -87,7 +88,7 @@
      <br>
      <br>
      <li>
-      Une simple commande permet de revenir sur <a href="dictionary#ID040">un système de base</a> et permet par exemple de changer complètement son environnement graphique.
+      Une simple commande permet de supprimer <a href="dictionary#ID040">un environnement graphique</a> et permet donc de changer complètement son environnement graphique.
       <p>
       (par ex. de KDE vers XFCE) sans devoir tout réinstaller et sans devoir tout retélécharger, les <a href="dictionary#ID005">paquets</a> déjà téléchargés (et à jour) seront simplement réinstallés.
      <br>

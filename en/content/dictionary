@@ -164,9 +164,7 @@
     <a name='ID040'></a>
     <h2>The base system</h2>
       The NuTyX 'base system' defines the minimum set of <a href="#ID005">packages</a> that will never be removed.
-     <br><br>
-      The list of <a href="#ID005">packages</a> to keep when we want to return to a base system is defined in the <i>/etc/cards.conf</i> file.
-      The keyword at the beginning of the line is: <i>base</i>.
+
     <a name='ID050'></a>
     <h2>A script</h2>
       A script is used (like a cinema script) to define each action that has to be executed by the interpreter.
